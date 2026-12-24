@@ -26,12 +26,12 @@ Ride-hailing companies generate thousands of trip records every month. Raw expor
 
 ## Architecture
 
- ![Architecture](../images/Architecture_diagram.jpeg)
+ ![Architecture](ride_hailing_trip/images/Architecture_diagram.jpeg)
 
 
 ## Pipeline Lineage
 
- ![Pipeline lineage](../images/pipeline-lineage.jpeg)
+ ![Pipeline lineage](ride_hailing_trip/images/pipeline-lineage.jpeg)
 
 | Object | Type | Description |
 |---------|---------|-------------|
