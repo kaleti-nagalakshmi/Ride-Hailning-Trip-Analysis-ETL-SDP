@@ -137,6 +137,12 @@ Ensures no records are lost during processing.
 - Total Revenue
 - Platform Earnings
 - Monthly Revenue Trend
+# Ride Hailing Trip Analysis
+
+## Dashboard Visualizations
+
+### 1. Overview Dashboard
+![Overview Dashboard](ride_hailing_trip/Dashboard/overview_dashboard.jpeg)
 
 ### Page 2 – Vehicle & Payments
 
@@ -145,6 +151,9 @@ Ensures no records are lost during processing.
 - Average Rating
 - Payment Method Analysis
 
+### 2. Data Quality
+![Data Quality](ride_hailing_trip/Dashboard/Data%20Quality.jpeg)
+
 ### Page 3 – Data Quality
 
 - Bronze Rows
@@ -152,6 +161,9 @@ Ensures no records are lost during processing.
 - Rejected Rows
 - Duplicate Rows
 - Reconciliation Status
+
+### 3. Vehicles and Payments
+![Vehicles and Payments](ride_hailing_trip/Dashboard/vehicles%20and%20payments.jpeg)
 
 ## How to Run
 
