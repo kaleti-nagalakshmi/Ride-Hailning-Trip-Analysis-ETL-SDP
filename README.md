@@ -1,7 +1,8 @@
 # Ride Hailing Trip Analytics Platform: Medallion Architecture with Lakeflow Spark Declarative Pipelines
 
 An end-to-end ride-hailing analytics ETL pipeline built on  Databricks using Lakeflow Spark Declarative Pipelines (SQL) and the Medallion Architecture (Bronze → Silver → Gold).
-![overview](ride_hailing_trip/images/ride.jpeg)
+
+![overview](ride_hailing_trip/images/ride.png)
 
 ## Table of Contents
 
